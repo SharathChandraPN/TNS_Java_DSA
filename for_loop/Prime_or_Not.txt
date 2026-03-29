@@ -1,0 +1,13 @@
+//check it is prime or not
+int num = 28;
+		boolean isPrime = true;
+		for(int i=2;i<=Math.sqrt(num);i++) {
+			if(num%i==0) {
+				isPrime=false;
+				break;
+			}
+		}
+		if(num<=1)isPrime=false;
+		System.out.println(num + " is "+ (isPrime ? "prime" : "not a prime"));
+				
+		}
