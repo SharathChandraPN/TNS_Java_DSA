@@ -1,0 +1,11 @@
+int Amount = 0;
+		int Total_Amount = 0;
+		if(Amount<Total_Amount) {
+			System.out.println("Transaction sucessful!💛💚💙");
+		}
+		else if(Amount>Total_Amount) {
+			System.out.println("Insufficent funds!☢☢☢☢");
+		}
+		else {
+			System.out.println("No transaction!🤣🤣🤣🤣😂");
+		}
